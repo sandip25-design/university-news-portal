@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Medhavi sills university</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">News</a>
+        <a href="#">Events</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section aria-labelledby="events-heading">
+        <h2 id="events-heading">Upcoming Events</h2>
+        <table class="events-table" role="table">
+          <caption> upcoming events </caption>
+          <thead>
+            <tr>
+              <th scope="col">Event Name</th>
+              <th scope="col">Date</th>
+              <th scope="col">Venue</th>
+              <th scope="col">Coordinator</th>
+            </tr>
+          </thead>
+          <section class="info-grid">
+        <article class="card">
+          <h3> News</h3>
+          <p>football event announced next month.</p>
+        </article>
+        <article class="card">
+          <h3>Upcoming Events</h3>
+          <p>collage play ground,.</p>
+        </article>
+        <article class="card">
+          <h3>Student Support</h3>
+          <p>Access academic help</p>
+        </article>
+      </section>
+          <tbody>
+            <tr>
+              <td>Invicta</td>
+              <td>18 July</td>
+              <td>Sangkhola</td>
+              <td>Sandip Subba</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+                  </div>
+
+
+ <section aria-labelledby="form-heading">
+        <h2 id="form-heading">Student Registration</h2>
+        <div class="container">
+          <form id="registration-form" novalidate>
+            <div>
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+           </div>
+ <div>
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+              <span id="emailError" class="error" aria-live="polite"></span>
+            </div>
+
+            <div>
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" pattern="[0-9+\-() ]{7,20}">
+              <span id="phoneError" class="error" aria-live="polite"></span>
+            </div>
+
+            <div>
+              <button type="submit">Register</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+
+
+    
+  </body>
+</html>
